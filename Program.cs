@@ -109,8 +109,6 @@ class Program
 {
     static void Main()
     {
-        Console.WriteLine("Домашнее задание 11.1. Фабрика зданий Creator (действий от пользователя не требуется).");
-
         int n1 = Creator.CreateBuild();
         int n2 = Creator.CreateBuild(30, 10);
         int n3 = Creator.CreateBuild(45, 15, 120, 4);
