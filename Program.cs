@@ -75,8 +75,6 @@ namespace cshomework10
     {
         static void Main()
         {
-            Console.WriteLine("Домашнее задание 12.1. Комплексные числа (действий от пользователя не требуется).");
-
             ComplexNumber a = new ComplexNumber(2, 3);
             ComplexNumber b = new ComplexNumber(1, -4);
 
