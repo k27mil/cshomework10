@@ -49,5 +49,15 @@
   <ItemGroup>
     <None Include="App.config" />
   </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BankLib\BankLib.csproj">
+      <Project>{654a2ac0-658c-4a28-96f7-a2c056cb4c5e}</Project>
+      <Name>BankLib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BuildingLibs\BuildingLibs.csproj">
+      <Project>{3f276eaa-d25c-41f0-aa3b-bb9ddeaae263}</Project>
+      <Name>BuildingLibs</Name>
+    </ProjectReference>
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
