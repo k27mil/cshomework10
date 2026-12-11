@@ -5,8 +5,6 @@ class Program
 {
     static void Main()
     {
-        Console.WriteLine("Домашнее задание 11.2. Классы зданий лежат в сборке BuildingLib.dll.");
-
         int n1 = Creator.CreateBuild();
         int n2 = Creator.CreateBuild(30, 10);
         int n3 = Creator.CreateBuild(45, 15, 120, 4);
