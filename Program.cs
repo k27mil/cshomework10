@@ -100,8 +100,6 @@ class Program
 {
     static void Main()
     {
-        Console.WriteLine("Упражнение 11.1. Фабрика банковских счетов (действий от пользователя не требуется).");
-
         int a = AccountFactory.CreateAccount();
         int b = AccountFactory.CreateAccount(1000m);
         int c = AccountFactory.CreateAccount(AccountType.Savings);
